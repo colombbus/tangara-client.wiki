@@ -1,4 +1,4 @@
-All the links and states of JS (and others) resources
+States and all links about JS (and others) resources
 Differents ways:
   * http://www.remcodraijer.nl/quintus/tutorial.html
   * http://html5quintus.com/
