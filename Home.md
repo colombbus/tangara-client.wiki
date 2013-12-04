@@ -7,7 +7,7 @@ Differents ways:
   * Link [Rhino](https://developer.mozilla.org/en-US/docs/Rhino), moteur de script javascript pour Java
   * Link [training curse](http://www.webisn.byethost5.com/babylonjs) de [babylonjs](http://www.babylonjs.com/), api 3d en javascript (webgl).
 
-code edition :
+Code edition :
   * [ace](http://ace.c9.io/)
   * [demo ace](http://ace.c9.io/#nav=about)
 
