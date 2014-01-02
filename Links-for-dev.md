@@ -17,4 +17,6 @@ Framework for mobile integration :
   * http://dojotoolkit.org/
   * http://www.tidesdk.org/
   * http://cordova.apache.org/
-http://cordova.apache.org/
+
+SplitPane
+  * http://layout.jquery-dev.net/
