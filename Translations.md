@@ -88,5 +88,5 @@ Locate the old translation system
   * [GraphicsPane](https://github.com/colombbus/tangara/blob/master/software/src/main/java/org/colombbus/tangara/GraphicsPane.java)
   * [Program](https://github.com/colombbus/tangara/blob/master/software/src/main/java/org/colombbus/tangara/Program.java)
   * [THandler](https://github.com/colombbus/tangara/blob/master/software/src/main/java/org/colombbus/tangara/THandler.java)
-  * TWitness 
-  * Tools 
+  * [TWitness](https://github.com/colombbus/tangara/blob/master/software/src/main/java/org/colombbus/tangara/TWitness.java)
+  * [Tools](https://github.com/colombbus/tangara/blob/master/software/src/main/java/org/colombbus/tangara/Tools.java)
