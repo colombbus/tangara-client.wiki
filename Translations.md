@@ -85,8 +85,8 @@ Locate the old translation system
   * [WriteMessages](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/WriteMessages.java)
 
 ##Software list  from Tangara (java) :
-  * GraphicsPane 
-  * Program 
-  * THandler 
+  * [GraphicsPane](https://github.com/colombbus/tangara/blob/master/software/src/main/java/org/colombbus/tangara/GraphicsPane.java)
+  * [Program](https://github.com/colombbus/tangara/blob/master/software/src/main/java/org/colombbus/tangara/Program.java)
+  * [THandler](https://github.com/colombbus/tangara/blob/master/software/src/main/java/org/colombbus/tangara/THandler.java)
   * TWitness 
   * Tools 
