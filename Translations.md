@@ -45,6 +45,8 @@ Locate the old translation system
   * [Light3D](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Light3D.java)
   * [List](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/List.java)
   * [Location](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Location.java)
+  * MotorA
+  * MotorT
   * [Object3D](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Object3D.java)
   * [Path](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Path.java)
   * [Path3D](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Path3D.java)
@@ -59,6 +61,7 @@ Locate the old translation system
   * [Rider](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Rider.java)
   * [Rider3D](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Rider3D.java)
   * [Segment3D](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Segment3D.java)
+  * SerialLink
   * [Sound](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Sound.java)
   * [Space3D](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Space3D.java)
   * [Sphere3D](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Sphere3D.java)
@@ -83,10 +86,7 @@ Locate the old translation system
 
 ##Software list  from Tangara (java) :
   * [GraphicsPane](https://github.com/colombbus/tangara/blob/master/software/src/main/java/org/colombbus/tangara/GraphicsPane.java)
-  * [MotorA](https://github.com/colombbus/tangara/blob/master/software/src/main/java/org/colombbus/tangara/objects/MotorA.java)
-  * [MotorT](https://github.com/colombbus/tangara/blob/master/software/src/main/java/org/colombbus/tangara/objects/MotorT.java)
   * [Program](https://github.com/colombbus/tangara/blob/master/software/src/main/java/org/colombbus/tangara/Program.java)
-  * [SerialLink](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/SerialLink.java)
   * THandler
   * [Tools](https://github.com/colombbus/tangara/blob/master/software/src/main/java/org/colombbus/tangara/Tools.java)
   * [TWitness](https://github.com/colombbus/tangara/blob/master/software/src/main/java/org/colombbus/tangara/TWitness.java)
