@@ -18,7 +18,7 @@ Locate the old translation system
   * [Box3D](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Box3D.java)
   * [Button](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Button.java)
   * [Calculator](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Calculator.java)
-  * [Card](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Card.java)
+  * Card
   * [Character](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Character.java)
   * [Chronometer](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Chronometer.java)
   * [Circle](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Circle.java)
@@ -45,8 +45,6 @@ Locate the old translation system
   * [Light3D](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Light3D.java)
   * [List](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/List.java)
   * [Location](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Location.java)
-  * [MotorA](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/MotorA.java)
-  * [MotorT](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/MotorT.java)
   * [Object3D](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Object3D.java)
   * [Path](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Path.java)
   * [Path3D](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Path3D.java)
@@ -60,7 +58,6 @@ Locate the old translation system
   * [Rectangle](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Rectangle.java)
   * [Rider](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Rider.java)
   * [Rider3D](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Rider3D.java)
-  * [SerialLink](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/SerialLink.java)
   * [Segment3D](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Segment3D.java)
   * [Sound](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Sound.java)
   * [Space3D](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/Space3D.java)
@@ -86,7 +83,10 @@ Locate the old translation system
 
 ##Software list  from Tangara (java) :
   * [GraphicsPane](https://github.com/colombbus/tangara/blob/master/software/src/main/java/org/colombbus/tangara/GraphicsPane.java)
+  * [MotorA](https://github.com/colombbus/tangara/blob/master/software/src/main/java/org/colombbus/tangara/objects/MotorA.java)
+  * [MotorT](https://github.com/colombbus/tangara/blob/master/software/src/main/java/org/colombbus/tangara/objects/MotorT.java)
   * [Program](https://github.com/colombbus/tangara/blob/master/software/src/main/java/org/colombbus/tangara/Program.java)
-  * [THandler](https://github.com/colombbus/tangara/blob/master/software/src/main/java/org/colombbus/tangara/THandler.java)
-  * [TWitness](https://github.com/colombbus/tangara/blob/master/software/src/main/java/org/colombbus/tangara/TWitness.java)
+  * [SerialLink](https://github.com/colombbus/tangara/blob/master/objects/src/main/java/org/colombbus/tangara/objects/SerialLink.java)
+  * THandler
   * [Tools](https://github.com/colombbus/tangara/blob/master/software/src/main/java/org/colombbus/tangara/Tools.java)
+  * [TWitness](https://github.com/colombbus/tangara/blob/master/software/src/main/java/org/colombbus/tangara/TWitness.java)
