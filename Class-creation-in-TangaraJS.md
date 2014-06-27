@@ -47,13 +47,13 @@ Singleton classes in TangaraJS :
 
 ###  TObject creation
 To create a TObject `TOxample`:
-  1. Create a directories 
+  1. Create directories 
 
   `tangara/objects/toxample`
 
   `tangara/objects/toxample/resources/`
 
-  2. Add to files 
+  2. Add files 
 
   `tangara/objects/resources/i18n.json`
 
