@@ -29,7 +29,9 @@ define(['jquery'], function($) {
     function TSingleton() {
         
         [...]
-
+###  TObject creation
+To create a TObject `TOxample`:
+  - Create a directory `toxample` in 
         var singletonInstance = new TSingleton();
 
         return TSingleton;
@@ -44,4 +46,23 @@ Singleton classes in TangaraJS :
   * [TUI.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TUI.js)
   * [TUtils.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TUtils.js)
 
-
+###  TObject creation
+To create a TObject `TOxample`:
+  - Create a directories 
+  * `tangara/objects/toxample`
+  * `tangara/objects/toxample/resources/`
+  - Add to files 
+  * `tangara/objects/resources/i18n.json`
+  * `tangara/objects/resources/messages.json`
+  - Add a block to `tangara/objects/objects.json`
+<pre>
+    ,
+    "Text": {
+        "path": "text",
+        "translations": {
+            "fr": "Texte",
+            "es": "TBT",
+            "en": "Text"
+        }
+    }
+</pre>
