@@ -1,5 +1,6 @@
 ## Simple class creation
-  * Simple class `TSimple.js` including `jQuery`: function without and with parameter
+
+  * Simple class `TSimple.js` including `jQuery`: function without and with parameter :
 
     define(['jquery'], function($) {
         function TSimple() {
@@ -10,7 +11,7 @@
             this.speak = function(sentence) {
                 console.log("I say: " + sentence);
             };
-    	      return TSimple;
+            return TSimple;
         }
     });
 
