@@ -21,7 +21,9 @@ define(['jquery'], function($) {
 });
 </pre>
 
-  * Complex class `TComplex.js` is a singleton like [TEnvironment.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TEnvironment.js)
+###  Complex class `TComplex.js`
+A more complicated class can be created like [TEnvironment.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TEnvironment.js) to be singleton.
+
 <pre>
 define(['jquery'], function($) {
     function TSingleton() {
@@ -34,11 +36,12 @@ define(['jquery'], function($) {
     }
 });
 </pre>
-  * [TParser.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TParser.js)
-  * [TLink.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TLink.js)
-  * [TEnvironment.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TEnvironment.js)
-  * [TRuntime.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TRuntime.js)
-  * [TUI.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TUI.js)
-  * [TUtils.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TUtils.js)
+Singleton classes in TangaraJS :
+    * [TParser.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TParser.js)
+    * [TLink.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TLink.js)
+    * [TEnvironment.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TEnvironment.js)
+    * [TRuntime.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TRuntime.js)
+    * [TUI.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TUI.js)
+    * [TUtils.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TUtils.js)
 
 
