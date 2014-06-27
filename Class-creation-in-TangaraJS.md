@@ -37,11 +37,11 @@ define(['jquery'], function($) {
 });
 </pre>
 Singleton classes in TangaraJS :
-    * [TParser.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TParser.js)
-    * [TLink.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TLink.js)
-    * [TEnvironment.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TEnvironment.js)
-    * [TRuntime.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TRuntime.js)
-    * [TUI.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TUI.js)
-    * [TUtils.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TUtils.js)
+  * [TParser.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TParser.js)
+  * [TLink.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TLink.js)
+  * [TEnvironment.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TEnvironment.js)
+  * [TRuntime.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TRuntime.js)
+  * [TUI.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TUI.js)
+  * [TUtils.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TUtils.js)
 
 
