@@ -1,22 +1,44 @@
-## Simple class creation
+## Simple class creation main application
+###  Simple class `TSimplex.js` 
+A simple class can be created like this. 
 
-  * Simple class `TSimplex.js` including `jQuery`: function without and with parameter :
-    
+Notice that the `index` scope is TSimplex; 
 
-    define(['jquery'], function($) {
+<pre>
+define(['jquery'], function($) {
+    function TSimplex() {
+        var index = 3; 
+        
+        this.monolog = function() {
+            console.log("I speak alone");
+        };
+        
+        this.speak = function(sentence) {
+            console.log("I say: " + sentence);
+        };
+        return TSimplex;
+    }
+});
+</pre>
 
-        function TSimplex() {
+  * Complex class `TComplex.js` is a singleton like [TEnvironment.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TEnvironment.js)
+<pre>
+define(['jquery'], function($) {
+    function TSingleton() {
+        
+        [...]
 
-            this.monolog = function() {    
-                console.log("I speak alone");
-            };
-            
-            this.speak = function(sentence) {
-                console.log("I say: " + sentence);
-            };
-    
-            return TSimplex;
-        }
-    });
-    
-qsdf
+        var singletonInstance = new TSingleton();
+
+        return TSingleton;
+    }
+});
+</pre>
+  * [TParser.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TParser.js)
+  * [TLink.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TLink.js)
+  * [TEnvironment.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TEnvironment.js)
+  * [TRuntime.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TRuntime.js)
+  * [TUI.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TUI.js)
+  * [TUtils.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TUtils.js)
+
+
