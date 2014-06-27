@@ -1,6 +1,7 @@
 ## Simple class creation
 
   * Simple class `TSimplex.js` including `jQuery`: function without and with parameter :
+    
 
     define(['jquery'], function($) {
 
