@@ -13,6 +13,8 @@
             this.speak = function(sentence) {
                 console.log("I say: " + sentence);
             };
+
             return TSimplex;
         }
+
     }); 
