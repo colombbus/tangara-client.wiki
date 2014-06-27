@@ -13,3 +13,5 @@
     	      return TSimple;
         }
     });
+
+  * Simple class `TComplex.js` including TangaraJS classes
