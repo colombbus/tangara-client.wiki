@@ -1,14 +1,15 @@
 ## Simple class creation
+  * Simple class `TSimple.js` including `jQuery`: function without and with parameter
 
     define(['jquery'], function($) {
-        function TRegis() {
+        function TSimple() {
             var index = 3; 
-    
-            this.parler = function(phrase) {
-                console.log("Je dis : " + phrase );
+            this.monolog = function() {
+                console.log("I speak alone");
             };
-    	      return TRegis;
-            }
+            this.speak = function(sentence) {
+                console.log("I say: " + sentence);
+            };
+    	      return TSimple;
+        }
     });
-
-dfq
