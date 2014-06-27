@@ -22,6 +22,7 @@ define(['jquery'], function($) {
 </pre>
 
 ###  Complex class `TComplex.js`
+
 A more complicated class can be created like [TEnvironment.js](https://github.com/colombbus/tangarajs/blob/master/js/tangara/TEnvironment.js) to be singleton.
 
 <pre>
@@ -29,9 +30,7 @@ define(['jquery'], function($) {
     function TSingleton() {
         
         [...]
-###  TObject creation
-To create a TObject `TOxample`:
-  - Create a directory `toxample` in 
+
         var singletonInstance = new TSingleton();
 
         return TSingleton;
