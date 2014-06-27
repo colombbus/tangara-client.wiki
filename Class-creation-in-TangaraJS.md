@@ -1,7 +1,8 @@
 ## Simple class creation
+`
+requirejs();
 
-> requirejs();
+requirejs();
 
-> requirejs();
-
-> requirejs();
+requirejs();
+`
