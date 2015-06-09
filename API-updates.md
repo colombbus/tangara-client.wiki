@@ -1,5 +1,8 @@
 * Image()
-  * chargerImage()
+  * chargerImage() -> ajouterImage()
 
-* Texte
-  * définirTailleTexte()
+* Texte()
+  * définirTailleTexte() -> définirTaille()
+
+* Bouton()
+  * colorier() -> définirCouleur()
