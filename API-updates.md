@@ -6,3 +6,5 @@
 
 * Bouton()
   * colorier() -> définirCouleur()
+* Minuteur()
+  * définirPremierDélai() -> définirDélaiInitial()
